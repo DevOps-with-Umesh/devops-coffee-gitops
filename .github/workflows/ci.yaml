@@ -76,7 +76,7 @@ jobs:
           tar xzf "trivy_${V}_Linux-64bit.tar.gz" trivy && sudo mv trivy /usr/local/bin/
       - name: Report for the Security tab
         run: trivy config --format sarif --output trivy-config.sarif .
-      - uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+      - uses: github/codeql-action/upload-sarif@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6
         if: always()
         continue-on-error: true   # the Security tab needs code scanning enabled on the repo
         with:
